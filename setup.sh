@@ -20,14 +20,14 @@ file=$(find ./ -type f -iname "*.png")
 if [[ -z "$file" ]]; then
 echo "pls add the png file"
 else
-config_path=~/.config/fastfetch
-img_path=~/fastfetch_logo
+config_path="$HOME/.config/fastfetch"
+img_path="$HOME/fastfetch_logo"
   if [[ -d "$config_path" && -d "$img_path" ]]; then
   echo "skipping part"  
   else
-    mkdir ~/.config/fastfetch
+    mkdir $config_path
     touch ~/.config/fastfetch/config.jsonc
-    mkdir ~/fastfetch_logo
+    mkdir $img_path
 
   fi
 
